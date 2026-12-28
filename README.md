@@ -4,6 +4,9 @@
 
 # 🐺 Bitiglig
 
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 ![Status](https://img.shields.io/badge/Status-Active-success)
 ![Contributions](https://img.shields.io/badge/Contributions-Welcome-orange)
 ![License](https://img.shields.io/badge/License-MIT-blue)
